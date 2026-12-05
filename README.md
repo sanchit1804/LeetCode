@@ -26,6 +26,7 @@ LeetCode Only
 | [0134-gas-station](https://github.com/sanchit1804/LeetCode/tree/master/0134-gas-station) |
 | [0139-word-break](https://github.com/sanchit1804/LeetCode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/sanchit1804/LeetCode/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/sanchit1804/LeetCode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/sanchit1804/LeetCode/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/sanchit1804/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/sanchit1804/LeetCode/tree/master/0213-house-robber-ii) |
@@ -160,6 +161,7 @@ LeetCode Only
 | [0128-longest-consecutive-sequence](https://github.com/sanchit1804/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/sanchit1804/LeetCode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/sanchit1804/LeetCode/tree/master/0141-linked-list-cycle) |
+| [0169-majority-element](https://github.com/sanchit1804/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/sanchit1804/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sanchit1804/LeetCode/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/sanchit1804/LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -247,6 +249,7 @@ LeetCode Only
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/sanchit1804/LeetCode/tree/master/0056-merge-intervals) |
+| [0169-majority-element](https://github.com/sanchit1804/LeetCode/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/sanchit1804/LeetCode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/sanchit1804/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/sanchit1804/LeetCode/tree/master/0268-missing-number) |
@@ -259,6 +262,7 @@ LeetCode Only
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sanchit1804/LeetCode/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/sanchit1804/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1657-determine-if-two-strings-are-close](https://github.com/sanchit1804/LeetCode/tree/master/1657-determine-if-two-strings-are-close) |
 | [2833-furthest-point-from-origin](https://github.com/sanchit1804/LeetCode/tree/master/2833-furthest-point-from-origin) |
@@ -336,6 +340,7 @@ LeetCode Only
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sanchit1804/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/sanchit1804/LeetCode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/sanchit1804/LeetCode/tree/master/0169-majority-element) |
 ## Matrix
 |  |
 | ------- |
@@ -391,4 +396,8 @@ LeetCode Only
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/sanchit1804/LeetCode/tree/master/0961-n-repeated-element-in-size-2n-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sanchit1804/LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
