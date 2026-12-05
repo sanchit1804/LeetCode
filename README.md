@@ -12,6 +12,7 @@ LeetCode Only
 | [0001-two-sum](https://github.com/sanchit1804/LeetCode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/sanchit1804/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/sanchit1804/LeetCode/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/sanchit1804/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/sanchit1804/LeetCode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/sanchit1804/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0045-jump-game-ii](https://github.com/sanchit1804/LeetCode/tree/master/0045-jump-game-ii) |
@@ -223,6 +224,7 @@ LeetCode Only
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sanchit1804/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/sanchit1804/LeetCode/tree/master/0005-longest-palindromic-substring) |
+| [0014-longest-common-prefix](https://github.com/sanchit1804/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/sanchit1804/LeetCode/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/sanchit1804/LeetCode/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/sanchit1804/LeetCode/tree/master/0072-edit-distance) |
@@ -391,6 +393,7 @@ LeetCode Only
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/sanchit1804/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/sanchit1804/LeetCode/tree/master/0139-word-break) |
 ## Brute-Force Search
 |  |
